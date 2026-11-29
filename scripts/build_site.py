@@ -118,6 +118,9 @@ def main():
     ns, nc = build_replays(args.run, os.path.join(args.out, "replays"), args.max_stages, args.replays, args.note)
     shutil.copy(os.path.join(v3, "town.html"), os.path.join(args.out, "index.html"))
     shutil.copy(os.path.join(v3, "CREDITS.md"), os.path.join(args.out, "CREDITS.md"))
+    shot = os.path.join(HERE, "..", "docs", "screenshot.jpg")  # og:image in town.html
+    if os.path.exists(shot):
+        shutil.copy(shot, os.path.join(args.out, "screenshot.jpg"))
     for sub in ("assets", "vendor", "town"):
         dst = os.path.join(args.out, sub)
         if os.path.exists(dst):
