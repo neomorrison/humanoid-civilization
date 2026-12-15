@@ -1,0 +1,16 @@
+land 130  needs 3, easy food 50% silent eat 0.98 pop  170 | talkers eat 0.84 pop  145 | callers hold vs freeloaders 0.00
+land 130  needs 3, easy food 70% silent eat 0.99 pop  181 | talkers eat 0.87 pop  154 | callers hold vs freeloaders 0.00
+land 130  needs 6, easy food 50% silent eat 0.85 pop  155 | talkers eat 0.84 pop  151 | callers hold vs freeloaders 0.00
+land 130  needs 6, easy food 70% silent eat 0.92 pop  161 | talkers eat 0.85 pop  151 | callers hold vs freeloaders 0.00
+land 150  needs 3, easy food 50% silent eat 0.93 pop  163 | talkers eat 0.86 pop  151 | callers hold vs freeloaders 0.00
+land 150  needs 3, easy food 70% silent eat 0.96 pop  170 | talkers eat 0.87 pop  150 | callers hold vs freeloaders 0.00
+land 150  needs 6, easy food 50% silent eat 0.37 pop   64 | talkers eat 0.85 pop  159 | callers hold vs freeloaders 0.00
+land 150  needs 6, easy food 70% silent eat 0.80 pop  142 | talkers eat 0.84 pop  146 | callers hold vs freeloaders 0.00
+land 170  needs 3, easy food 50% silent eat 0.81 pop  145 | talkers eat 0.83 pop  145 | callers hold vs freeloaders 0.00
+land 170  needs 3, easy food 70% silent eat 0.89 pop  159 | talkers eat 0.86 pop  151 | callers hold vs freeloaders 0.00
+land 170  needs 6, easy food 50% silent eat 0.11 pop    6 | talkers eat 0.84 pop  145 | callers hold vs freeloaders 0.00
+land 170  needs 6, easy food 70% silent eat 0.66 pop  112 | talkers eat 0.84 pop  143 | callers hold vs freeloaders 0.00
+land 190  needs 3, easy food 50% silent eat 0.08 pop    2 | talkers eat 0.81 pop  148 | callers hold vs freeloaders 0.00
+land 190  needs 3, easy food 70% silent eat 0.74 pop  124 | talkers eat 0.85 pop  150 | callers hold vs freeloaders 0.00
+land 190  needs 6, easy food 50% silent eat 0.00 pop    0 | talkers eat 0.77 pop  134 | callers hold vs freeloaders -1.00
+land 190  needs 6, easy food 70% silent eat 0.58 pop  105 | talkers eat 0.81 pop  143 | callers hold vs freeloaders 0.00

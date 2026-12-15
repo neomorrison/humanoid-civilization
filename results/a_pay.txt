@@ -1,0 +1,9 @@
+world                  deaf eats talk eats deaf pop talk pop | callers' share vs freeloaders: kin-near / mixed | vs deaf: near / mixed
+scattered food              1.00      0.98      172      165 | 0.00 / 0.00 | 1.00 / 1.00
+food + danger               0.99      0.95      123      113 | 0.00 / 0.00 | 1.00 / 1.00
+food + more danger          0.97      0.84       94       74 | 0.00 / 0.00 | 0.70 / 1.00
+needs 3 to eat              0.99      0.98      173      172 | 0.00 / 0.00 | 1.00 / 1.00
+needs 3 + danger            0.97      0.96      147      141 | 0.00 / 0.00 | 1.00 / 1.00
+needs 3, sees far           1.00      1.00      172      173 | 0.11 / 0.22 | 0.00 / 0.00
+needs 3, hear 10            0.99      1.00      173      175 | 0.10 / 0.10 | 1.00 / 1.00
+needs 6 to eat              0.41      0.97       38      168 | 0.68 / 0.72 | 1.00 / 1.00

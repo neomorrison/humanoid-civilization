@@ -1,0 +1,4 @@
+one land, size 170           pop: silent 110, calls always 141, calls for help 164 | final share vs freeloaders: always 0.00, for help 0.75, for help starting at 10% 0.08
+one land, size 190           pop: silent 101, calls always 142, calls for help 155 | final share vs freeloaders: always 0.00, for help 1.00, for help starting at 10% 0.00
+9 valleys of 100             pop: silent 255, calls always 413, calls for help 476 | final share vs freeloaders: always 0.00, for help 0.99, for help starting at 10% 0.50
+9 valleys of 100, strangers  pop: silent 205, calls always 443, calls for help 463 | final share vs freeloaders: always 0.00, for help 0.76, for help starting at 10% 0.54

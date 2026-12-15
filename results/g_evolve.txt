@@ -1,0 +1,11 @@
+population sizes; frozen replays of the evolved beings
+valleys | NEVER COULD HEAR  silent start   89 -> evolved   38 | replay normal    0, deafened    0, scrambled    0 | voice at food 0.42/0.44 away 0.31/0.27 | rescued 74.9/1k | hearing helps in 0/6, message matters in 0/6 (mean +0 sd 0)
+valleys | family | noise    silent start   89 -> evolved   38 | replay normal    0, deafened    0, scrambled    0 | voice at food 0.37/0.47 away 0.38/0.29 | rescued 85.5/1k | hearing helps in 0/6, message matters in 0/6 (mean +0 sd 0)
+valleys | family | quiet    silent start   89 -> evolved   39 | replay normal    0, deafened    0, scrambled    0 | voice at food 0.25/0.48 away 0.22/0.38 | rescued 73.2/1k | hearing helps in 0/6, message matters in 0/6 (mean +0 sd 0)
+valleys | strangers | noise silent start   82 -> evolved   37 | replay normal    0, deafened    0, scrambled    0 | voice at food 0.48/0.28 away 0.48/0.31 | rescued 87.7/1k | hearing helps in 0/6, message matters in 0/6 (mean +0 sd 0)
+one land | family | noise   silent start   42 -> evolved   23 | replay normal    0, deafened    0, scrambled    0 | voice at food 0.40/0.36 away 0.35/0.41 | rescued 40.1/1k | hearing helps in 0/6, message matters in 0/6 (mean -0 sd 0)
+one land | family | quiet   silent start   42 -> evolved   18 | replay normal    0, deafened    0, scrambled    0 | voice at food 0.20/0.41 away 0.20/0.38 | rescued 43.8/1k | hearing helps in 0/6, message matters in 0/6 (mean +0 sd 0)
+
+real	5m41.195s
+user	0m0.000s
+sys	0m0.015s

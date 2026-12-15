@@ -1,5 +1,6 @@
-runs/
-site/
 __pycache__/
 *.pyc
-assets_src/
+*.nbi
+*.nbc
+runs/
+node_modules/

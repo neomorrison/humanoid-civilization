@@ -1,0 +1,12 @@
+land 110  alone is fine          silent eat 1.00 pop  183 | talkers eat 0.83 pop  146 | callers hold vs freeloaders 0.00
+land 110  needs 3 + easy food    silent eat 1.00 pop  178 | talkers eat 0.80 pop  139 | callers hold vs freeloaders 0.00
+land 110  needs 6 + easy food    silent eat 0.93 pop  173 | talkers eat 0.79 pop  143 | callers hold vs freeloaders 0.00
+land 110  ramp to 6 + easy food  silent eat 0.99 pop  186 | talkers eat 0.78 pop  139 | callers hold vs freeloaders 0.00
+land 180  alone is fine          silent eat 0.93 pop  158 | talkers eat 0.86 pop  147 | callers hold vs freeloaders 0.00
+land 180  needs 3 + easy food    silent eat 0.00 pop    0 | talkers eat 0.84 pop  141 | callers hold vs freeloaders 1.00
+land 180  needs 6 + easy food    silent eat 0.00 pop    0 | talkers eat 0.78 pop  137 | callers hold vs freeloaders 1.00
+land 180  ramp to 6 + easy food  silent eat 0.00 pop    0 | talkers eat 0.81 pop  144 | callers hold vs freeloaders -1.00
+land 260  alone is fine          silent eat 0.32 pop   58 | talkers eat 0.58 pop  104 | callers hold vs freeloaders 0.00
+land 260  needs 3 + easy food    silent eat 0.00 pop    0 | talkers eat 0.15 pop   14 | callers hold vs freeloaders -1.00
+land 260  needs 6 + easy food    silent eat 0.00 pop    0 | talkers eat 0.00 pop    0 | callers hold vs freeloaders -1.00
+land 260  ramp to 6 + easy food  silent eat 0.00 pop    0 | talkers eat 0.00 pop    0 | callers hold vs freeloaders -1.00

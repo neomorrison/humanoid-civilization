@@ -1,0 +1,22 @@
+bare arm: 20.0 m/s at most
+springy wood      + fibre cord     54.2 m/s  (pulled 0.60 m, 234 N)
+springy wood      + stretchy gut   39.2 m/s  (pulled 0.60 m, 128 N)
+dry brittle wood  + fibre cord    SNAPS  (pulled 0.11 m, 43 N)
+dry brittle wood  + stretchy gut  SNAPS  (pulled 0.55 m, 106 N)
+green sapling     + fibre cord     38.0 m/s  (pulled 0.60 m, 111 N)
+green sapling     + stretchy gut   24.2 m/s  (pulled 0.60 m, 68 N)
+bone              + fibre cord    SNAPS  (pulled 0.53 m, 300 N)
+bone              + stretchy gut   46.3 m/s  (pulled 0.60 m, 167 N)
+stone             + fibre cord    SNAPS  (pulled 0.00 m, 0 N)
+stone             + stretchy gut  SNAPS  (pulled 0.00 m, 0 N)
+soft vine         + fibre cord     12.1 m/s  (pulled 0.60 m, 10 N)
+soft vine         + stretchy gut   10.1 m/s  (pulled 0.60 m, 8 N)
+lead              + fibre cord    SNAPS  (pulled 0.10 m, 47 N)
+lead              + stretchy gut  SNAPS  (pulled 0.44 m, 92 N)
+crude to good, springy wood:
+  rod 0.6 m, 6 mm thick: SNAPS (pulled 0.32 m, 123 N)
+  rod 0.8 m, 8 mm thick: SNAPS (pulled 0.43 m, 164 N)
+  rod 1.0 m, 10 mm thick: SNAPS (pulled 0.50 m, 203 N)
+  rod 1.5 m, 15 mm thick: 54.2 m/s (pulled 0.60 m, 234 N)
+  rod 1.7 m, 16 mm thick: 50.9 m/s (pulled 0.60 m, 216 N)
+400 random rod+cord builds: 48% snap, 34% beat the bare arm, best 66 m/s
